@@ -165,21 +165,22 @@ Use **Live Server** in VS Code.
 ## 📸 Screenshots
 
 ### 🏠 Home Page
-
 ![Home](screenshots/home.png)
 
 ### ⚖️ Balanced Analysis
+![Balanced 1](screenshots/balanced-analysis1.png)
 
-![Balanced Analysis](screenshots/balanced-analysis.png)
+![Balanced 2](screenshots/balanced-analysis2.png)
 
 ### 📚 Exam Analysis
+![Exam 1](screenshots/exam-analysis1.png)
 
-![Exam Analysis](screenshots/exam-analysis.png)
+![Exam 2](screenshots/exam-analysis2.png)
 
 ### 💪 Fitness Analysis
+![Fitness 1](screenshots/fitness-analysis1.png)
 
-![Fitness Analysis](screenshots/fitness-analysis.png)
-
+![Fitness 2](screenshots/fitness-analysis2.png)
 
 
 
