@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>LifeMirror AI Dynamic</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+<h1>🧠 LifeMirror AI</h1>
+
+<select id="goal">
+    <option value="balanced">⚖️ Balanced</option>
+    <option value="exam">📚 Exam</option>
+    <option value="fitness">🏃 Fitness</option>
+</select>
+
+<input type="number" id="study" placeholder="📚 Study Hours">
+<input type="number" id="sleep" placeholder="😴 Sleep Hours">
+<input type="number" id="mobile" placeholder="📱 Mobile Hours">
+<input type="number" id="exercise" placeholder="🏃 Exercise Hours">
+
+<button onclick="analyze()">Analyze</button>
+
+<div id="result"></div>
+
+<canvas id="chart"></canvas>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
